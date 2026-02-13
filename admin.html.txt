@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="bg-slate-900 text-white p-10">
+
+<h1 class="text-3xl text-blue-400 mb-8">Admin Dashboard</h1>
+
+<canvas id="chart"></canvas>
+
+<script>
+new Chart(document.getElementById("chart"), {
+type: "bar",
+data: {
+labels: ["Usuários", "Mensagens", "Tokens"],
+datasets: [{
+label: "Estatísticas",
+data: [120, 3400, 50000],
+backgroundColor: "#3b82f6"
+}]
+}
+});
+</script>
+
+</body>
+</html>
